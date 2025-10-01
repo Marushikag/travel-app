@@ -1,0 +1,11 @@
+.home-page {
+  text-align: center;
+  margin-top: 100px;
+}
+
+.home-page button {
+  padding: 10px 20px;
+  background-color: #3f51b5;
+  color: white;
+  border: none;
+}

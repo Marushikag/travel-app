@@ -1,0 +1,11 @@
+.details-page {
+  padding: 2rem;
+  text-align: center;
+}
+
+.details-page img {
+  width: 80%;
+  max-width: 600px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
